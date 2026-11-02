@@ -1,4 +1,4 @@
-names = ['Aron', 'Abigail', 'Alexander', 'Amelia', 'Aria', 'Benjamin', 'Beatrice', 'Blake', 'Brooke', 'Charlotte', 'Clara', 'Christopher', 'Daisy', 'Diana', 'David', 'Emma', 'Evelyn', 'Maya', 'Micheal', 'Morgan', 'Sofia', 'Scarlette' 'Sophia']
+names = ['Aron', 'Abigail', 'Alexander', 'Amelia', 'Aria', 'Benjamin', 'Beatrice', 'Blake', 'Brooke', 'Charlotte', 'Clara', 'Christopher', 'Daisy', 'Diana', 'David', 'Emma', 'Evelyn', 'Maya', 'Micheal', 'Morgan', 'Sofia', 'Scarlette', 'Sophia']
 
 group = {}
 
