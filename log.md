@@ -17,3 +17,12 @@ Skipped: #18 (hint above), #23
 AI/hints used: to understand euclidean steps
 Closed-book check score: 2.5/5 
 One thing I can't explain yet: axis, nan comparisons, and the unit-length meaning of “normalize” 
+
+Day 3:
+Done: Fixed repair block, earned kaggle's Pandas certificate 
+Hours:  6hrs
+Problems solved unaided: 3/3 accepted (387 and 20 needed an approach hint, 121 needed a trace example) 
+Stuck: missing values per column, highest 5 fares 
+AI/hints used: For leetcode
+Closed-book check score: 3.5/5 
+Pattern for this week: your first attempts fail on edge cases (empty stack, a minimum that comes late) and the second attempts pass. Before you submit, ask what happens when the input is empty, has one item, or has the smallest value last.
