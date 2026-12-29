@@ -1,0 +1,31 @@
+How to print and save this properly
+
+gkf = GroupKFold(n_splits=5)
+
+cross_validate(log_model, set1_X, set1_y, cv=gkf, groups=groups_train_1,
+               scoring={"rmse": "neg_root_mean_squared_error",
+                        "mae": "neg_mean_absolute_error"})
+
+op:
+{'fit_time': array([1.53990555, 1.48755717, 1.21109223, 1.07518411, 1.150249  ]),
+ 'score_time': array([0.03721309, 0.02457666, 0.02450085, 0.02304697, 0.03221178]),
+ 'test_rmse': array([-115058.16054373, -111486.78031158, -131964.48774514,
+        -109553.78338763, -144082.73972716]),
+ 'test_mae': array([-63753.07302682, -63564.61788291, -65829.00479393, -63021.49753292,
+        -65635.38970901])}
+
+log_model.fit(set1_X, set1_y)
+preds = log_model.predict(set1_X[:5])
+print(preds)               # should look like dollars (hundreds of thousands)
+print(set1_y[:5].values)
+
+[[ 239818.73224262]
+ [ 503089.13436292]
+ [ 248646.43365277]
+ [ 477067.39936955]
+ [1430419.21636182]]
+[[ 221900.]
+ [ 538000.]
+ [ 180000.]
+ [ 604000.]
+ [1225000.]]
